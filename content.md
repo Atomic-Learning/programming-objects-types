@@ -36,10 +36,10 @@ There are many types in programming and each will behave in a different way.
 
 Every object belongs to exactly one type. The type tells you what the object is and how you can work with it. When you create an object, you implicitly create it with a specific type:
 
-`7` is an object of type `Integer`<br>
-`"hello"` is an object of type `String`<br>
-`true` is an object of type `Boolean`<br>
-`[1, 2, 3]` is an object of type `List`
+* `7` is an object of type `Integer`
+* `"hello"` is an object of type `String`
+* `true` is an object of type `Boolean`
+* `[1, 2, 3]` is an object of type `List`
 
 # Type Safety
 
